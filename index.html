@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Payal Photography</title>
+  <style>
+    :root{
+      --bg:#FFF9FB;
+      --accent:#F6DDE8;
+      --accent2:#DFF3EE;
+      --dark:#263238;
+      --muted:#65737E;
+      --button:#F08FB3;
+      --card:#ffffff;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    body{margin:0;background:var(--bg);color:var(--dark)}
+    .container{max-width:1100px;margin:auto;padding:20px}
+    header{display:flex;justify-content:space-between;align-items:center;padding:18px;background:linear-gradient(90deg,var(--accent),var(--accent2));border-radius:14px;margin-top:20px}
+    nav a{margin-left:16px;text-decoration:none;color:var(--dark);font-weight:700}
+    h2{text-align:center;margin-top:40px}
+
+    /* CATEGORY BUTTONS */
+    .cat-menu{display:flex;justify-content:center;gap:12px;margin-top:20px;flex-wrap:wrap}
+    .cat-btn{padding:10px 18px;background:var(--button);color:white;border-radius:8px;font-weight:700;cursor:pointer;border:none}
+
+    /* GALLERY GRIDS */
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:20px}
+    .photo{height:180px;background:#eee;border-radius:10px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-weight:600}
+
+    /* VIDEO SECTION */
+    .video-box{margin-top:20px;background:#000;color:white;height:360px;border-radius:12px;display:flex;align-items:center;justify-content:center}
+
+    /* WHATSAPP BUTTON */
+    .whatsapp-float{position:fixed;bottom:20px;right:20px;background:#25D366;color:white;padding:14px 18px;border-radius:50px;font-weight:700;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.2)}
+
+    footer{text-align:center;color:var(--muted);margin-top:40px;padding:20px}
+  </style>
+
+  <script>
+    function showGallery(type){
+      document.querySelectorAll('.gallery-block').forEach(g=>g.style.display='none');
+      document.getElementById(type).style.display='grid';
+    }
+  </script>
+</head>
+<body>
+<div class="container">
+
+  <!-- 1) STUDIO NAME -->
+  <h2>Payal Photography</h2>
+  <p style="text-align:center;color:var(--muted);margin-top:-10px">Wedding • Birthday • Baby Shoot • Product • Acrylic Prints</p>
+
+  <!-- 2) CATEGORY MENU (WEDDING / BIRTHDAY / BABY / PRODUCT) -->
+  <div class="cat-menu">
+    <button class="cat-btn" onclick="showGallery('wedding')">Wedding Gallery</button>
+    <button class="cat-btn" onclick="showGallery('birthday')">Birthday Gallery</button>
+    <button class="cat-btn" onclick="showGallery('baby')">Baby Shoot</button>
+    <button class="cat-btn" onclick="showGallery('product')">Product Photos</button>
+  </div>
+
+  <!-- 3) GALLERY BLOCKS (Different categories) -->
+
+  <!-- Wedding Gallery -->
+  <section id="wedding" class="gallery-block gallery" style="display:grid">
+    <div class="photo">Wedding 1</div>
+    <div class="photo">Wedding 2</div>
+    <div class="photo">Wedding 3</div>
+    <div class="photo">Wedding 4</div>
+  </section>
+
+  <!-- Birthday Gallery -->
+  <section id="birthday" class="gallery-block gallery" style="display:none">
+    <div class="photo">Birthday 1</div>
+    <div class="photo">Birthday 2</div>
+    <div class="photo">Birthday 3</div>
+  </section>
+
+  <!-- Baby Shoot Gallery -->
+  <section id="baby" class="gallery-block gallery" style="display:none">
+    <div class="photo">Baby 1</div>
+    <div class="photo">Baby 2</div>
+    <div class="photo">Baby 3</div>
+  </section>
+
+  <!-- Product Gallery -->
+  <section id="product" class="gallery-block gallery" style="display:none">
+    <div class="photo">Product 1</div>
+    <div class="photo">Product 2</div>
+    <div class="photo">Product 3</div>
+  </section>
+
+  <!-- 4) VIDEO SECTION -->
+  <h2>Studio Videos</h2>
+  <div class="video-box">Your Video Here (YouTube/MP4)</div>
+
+  <!-- 5) BOOKING / LOCATION / SERVICES -->
+  <h2>Services</h2>
+  <ul style="font-size:18px;line-height:1.8">
+    <li>Wedding Studio Shoot</li>
+    <li>Birthday Shoot</li>
+    <li>Baby Shoot</li>
+    <li>Couple Portrait</li>
+    <li>Product Shoot</li>
+    <li>Acrylic Prints</li>
+  </ul>
+
+  <h2>Location</h2>
+  <p style="text-align:center;font-size:18px">Thakor Faliyu, Talsat, Vadodara</p>
+
+  <!-- WhatsApp Button -->
+  <a class="whatsapp-float" href="https://wa.me/919824629072" target="_blank">WhatsApp Booking</a>
+
+  <footer>© Payal Photography</footer>
+
+</div>
+</body>
+</html>
